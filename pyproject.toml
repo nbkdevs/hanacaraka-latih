@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hanacaraka-latih"
+version = "1.0.0"
+description = "Kartu hafalan dan kuis 20 aksara Hanacaraka (Aksara Jawa) untuk Python dan baris perintah."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "Alih Aksara Jawa", email = "nbkdevs@gmail.com" }]
+keywords = ["aksara jawa", "hanacaraka", "javanese", "flashcards", "kuis", "belajar", "indonesia", "unicode"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Environment :: Console",
+  "Intended Audience :: Education",
+  "License :: OSI Approved :: MIT License",
+  "Natural Language :: Indonesian",
+  "Programming Language :: Python :: 3",
+  "Topic :: Education",
+  "Topic :: Text Processing :: Linguistic",
+]
+
+[project.urls]
+Homepage = "https://alihaksarajawa.id/"
+Source = "https://github.com/nbkdevs/hanacaraka-latih"
+Issues = "https://github.com/nbkdevs/hanacaraka-latih/issues"
+
+[project.scripts]
+hanacaraka-latih = "hanacaraka_latih.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+hanacaraka_latih = ["py.typed"]
