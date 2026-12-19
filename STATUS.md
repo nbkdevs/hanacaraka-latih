@@ -1,17 +1,120 @@
-# STATUS hanacaraka-latih
-Tracker: https://docs.google.com/spreadsheets/d/1FmeV4d5lJ4V8EcWGSosv0CQSXUEt5xA-fs2I2qOygkE
+# STATUS alihaksarajawa.id softrank
+Sheet: https://docs.google.com/spreadsheets/d/1FmeV4d5lJ4V8EcWGSosv0CQSXUEt5xA-fs2I2qOygkE
+Rencana: PLAN.md. Diperbarui 14 Des 2026 (tangkap hari 2–4). Rencana diperbarui 11 Des: pembagian: 39 beranda, 22 halaman dalam, 1 halaman privasi (Edge) (diperbarui 11 Des 3:50 PM).
 
-| Platform | URL | Link | Status |
-|---|---|---|---|
-| PyPI | https://pypi.org/project/hanacaraka-latih/ | project_urls Homepage = beranda (nofollow) | Live (14 Des 2026) |
-| GitHub | https://github.com/nbkdevs/hanacaraka-latih | homepage = /blog/hanacaraka/ (nofollow) | Live (14 Des 2026) |
-| PyPI Stats | https://pypistats.org/packages/hanacaraka-latih | metadata Homepage → beranda (dofollow) | Live (15 Des 2026) |
-| RubyGems | https://rubygems.org/gems/hanacaraka-latih | "Homepage" → /blog/hanacaraka/ (nofollow); README tidak ditampilkan RubyGems | Live (17 Des 2026) |
-| ClawHub | https://clawhub.ai/nbkdevs/skills/hanacaraka-latih | SKILL.md "Aksara Jawa" → beranda (dofollow) | Live (17 Des 2026) |
-| RubyDoc.info | https://www.rubydoc.info/gems/hanacaraka-latih | otomatis dari README gem | Pending Review (belum terindeks, 17 Des 2026) |
+## 12 Des 2026 (Hari 1)
+- Dibangun: ekstensi Keyboard Aksara Jawa (Edge/Chrome + Firefox) dan tema Chrome Batik (keyboard-aksara-jawa/release, store/).
+- Mozilla Addons (baris 3): DIKIRIM, Pending Review. https://addons.mozilla.org/en-US/addon/keyboard-aksara-jawa/ (belum diverifikasi rel; hanya kolom support URL).
+- Chrome Web Store tema Batik (baris 4): LIVE (dicek 14 Des 2026, halaman publik berjudul "Batik", Homepage https://alihaksarajawa.id/). https://chromewebstore.google.com/detail/dnklmkihfgenmcmpbpofaldkdfglgika
+- Edge Add-ons (baris 2): TERTUNDA, partner.microsoft.com tidak terjangkau dari browser box (ERR_FAILED); perlu dicoba lagi.
 
-Sumber: `gem/` (gem Ruby hanacaraka-latih 1.0.0), `clawhub/` (skill ClawHub hanacaraka-latih 1.0.0).
+## 14 Des 2026 (Senin): mengejar hari 2–4 (rutin 13 dan 14 Des tidak jalan)
+Dicek ulang: Mozilla baris 3 masih Pending Review (API AMO 401 = ada tetapi belum publik). CWS baris 4 sudah LIVE.
+
+Hari 3 (dikerjakan penuh):
+- npm `alih-aksara-jawa` 1.0.0 LIVE https://www.npmjs.com/package/alih-aksara-jawa (baris 18; homepage = beranda).
+- PyPI `hanacaraka-latih` 1.0.0 LIVE https://pypi.org/project/hanacaraka-latih/ (baris 19; Homepage project_urls = beranda).
+- GitHub nbkdevs/hanacaraka-latih LIVE https://github.com/nbkdevs/hanacaraka-latih (baris 20; homepage = /blog/hanacaraka/).
+
+Hari 2 (sebagian):
+- GitHub nbkdevs/alih-aksara-jawa LIVE https://github.com/nbkdevs/alih-aksara-jawa (baris 17).
+- Aplikasi Android (Flutter) dibangun, diuji (15 tes), APK dan AAB ditandatangani: keyboard-aksara-jawa/release/. KIT AMAZON siap (store/listing-amazon.md), butuh peramban masuk (baris 5–15).
+- Tema Firefox Batik dibangun dan lolos web-ext lint: release/batik-firefox-theme-1.0.0.zip. KIT AMO siap (store/listing-amo-theme.md), butuh peramban masuk (baris 16).
+
+Hari 4 (dikerjakan lebih awal):
+- Docker Hub iamnazzal/keyboard-aksara-jawa (amd64+arm64, repo publik, README beranda) LIVE https://hub.docker.com/r/iamnazzal/keyboard-aksara-jawa (baris 21).
+- HF Space iamnazzal/keyboard-aksara-jawa LIVE https://huggingface.co/spaces/iamnazzal/keyboard-aksara-jawa (baris 22). rel tautan README = nofollow (diverifikasi), jadi kolom Link Type diubah ke Nofollow.
+- GitHub nbkdevs/keyboard-aksara-jawa LIVE https://github.com/nbkdevs/keyboard-aksara-jawa (baris 23).
+- Mirror otomatis: jsDelivr LIVE (rel nofollow, homepage terbaca) baris 24. UNPKG (500 saat dicek), npmmirror (sinkron masih 0.0.0-stage, sync diminta), Yarn dan PyPI Stats belum menampilkan tautan: Pending Review, cek ulang besok.
+
+## 14 Des 2026, 3:10 PM PKT: pengajuan peramban
+- Firefox AMO tema "Batik" (baris 16): Awaiting Review (Pending Review). https://addons.mozilla.org/en-US/firefox/addon/batik-aksara-jawa/ . Homepage dan support: https://alihaksarajawa.id/. Lisensi CC BY 4.0 (AMO tidak menyediakan MIT untuk tema). Tanpa tag.
+- Amazon Appstore "Keyboard Aksara Jawa" (baris 5–15, 11 pasar): dikirim 14 Des 2026 3:10 PM PKT. App ID amzn1.devportal.mobileapp.e448ba31af7c48df8027fcc75d9c8b3c. Semua 11 baris Pending Review; Item URL "ASIN pending" (satu pengajuan untuk semua pasar). Kolom situs/dukungan: https://alihaksarajawa.id/. Listing bahasa Inggris (konsol tidak menyediakan bahasa Indonesia); kategori Education.
+- Edge Add-ons (baris 2): masih tertunda.
+
+## 15 Des 2026 (Selasa, Hari 4): pengecekan ulang
+Hari 4 sudah dikerjakan lebih awal (baris 21-24). Hari ini hanya cek ulang:
+- Mozilla Addons ekstensi (baris 3) dan tema Batik (baris 16): LIVE (API AMO publik 200; homepage alihaksarajawa.id). rel tidak terlihat di HTML statis (render klien); tetap Nofollow sesuai rencana.
+- PyPI Stats (baris 28): LIVE, tautan https://alihaksarajawa.id/ tanpa rel (Dofollow).
+- UNPKG (25): URL hanya di package.json, tidak ada tautan klik: Pending Review. npmmirror (26): masih 0.0.0-stage. Yarn (27): tidak ada tautan. Tetap Pending Review.
+- Edge (2): masih tertunda; Amazon (5-15): masih Pending Review.
+
+## 16 Des 2026 (Rabu, Hari 5)
+Dibangun: repo nbkdevs/aksara-jawa-nama (crate Rust di crates/, paket PHP di php/ + composer.json di root). Tes: cargo test 12 tes integrasi + 1 doctest lulus; tes PHP 41 lulus; keluaran Rust dan PHP identik pada 2.604 nama acak × 6 kombinasi opsi; cargo package + cargo publish --dry-run OK; composer validate --strict OK.
+
+- crates.io `aksara-jawa-nama` 1.0.0 (baris 29): LIVE https://crates.io/crates/aksara-jawa-nama . Homepage field (URL polos) tanpa rel = Dofollow; tautan README "Aksara Jawa nama" rel="nofollow noopener noreferrer". Target /aksara-jawa-nama/ sesuai rencana.
+- Packagist `alihaksarajawa/aksara-jawa-nama` (baris 30): LIVE https://packagist.org/packages/alihaksarajawa/aksara-jawa-nama (dikirim 16 Des via sesi peramban nbkdevs, v1.0.0 sudah dirayapi). "Homepage", penulis "Alih Aksara Jawa" dan README "nama dalam Aksara Jawa" → /aksara-jawa-nama/, semua rel="nofollow ... ugc" (Nofollow). Packagist menandai "Language: Rust" karena repo juga berisi crate Rust; tidak masalah. Edge Add-ons (baris 2): partner.microsoft.com masih tidak terjangkau dari box (curl 000), tetap belum dikirim.
+- GitHub nbkdevs/aksara-jawa-nama (baris 31): LIVE https://github.com/nbkdevs/aksara-jawa-nama . README "Aksara Jawa nama" dan "nama dalam Aksara Jawa" + homepage repo, semua rel nofollow, target /aksara-jawa-nama/.
+- Socket.dev (baris 32): LIVE https://socket.dev/npm/package/alih-aksara-jawa (README npm tampil, ada tautan "Aksara Jawa" ke beranda). rel tidak bisa dibaca dari box (tantangan Cloudflare); tetap Nofollow sesuai rencana/pengamatan proyek sebelumnya.
+- deps.dev (baris 33): LIVE https://deps.dev/npm/alih-aksara-jawa . Homepage "https://alihaksarajawa.id/" rel="nofollow noopener noreferrer" (Nofollow).
+- Ecosyste.ms Packages (baris 34): LIVE https://packages.ecosyste.ms/registries/npmjs.org/packages/alih-aksara-jawa . "Homepage" → beranda, rel="nofollow" → kolom Link Type diubah ke Nofollow (rencana Dofollow).
+- Safety DB (baris 35): LIVE https://getsafety.com/packages/pypi/hanacaraka-latih (dari data.safetycli.com). "Package homepage" → beranda, rel="noopener noreferrer" (Dofollow).
+- docs.rs (baris 36): LIVE https://docs.rs/crate/aksara-jawa-nama/latest . "Homepage" dan README "Aksara Jawa nama" → /aksara-jawa-nama/, tanpa rel (Dofollow).
+
+Cek ulang sisa hari sebelumnya:
+- UNPKG (baris 25): LIVE https://app.unpkg.com/alih-aksara-jawa@1.0.0 . Tautan situs "alihaksarajawa.id" → beranda, tanpa rel (Dofollow).
+- Yarn (baris 27): LIVE https://yarnpkg.com/package?name=alih-aksara-jawa . "Website" (rel noopener noreferrer) dan README "Aksara Jawa" / "alihaksarajawa.id" / "panduan Aksara Jawa" tanpa rel → beranda (Dofollow).
+- npmmirror (baris 26): masih 0.0.0-stage, tanpa tautan. Tetap Pending Review.
+- Edge Add-ons (baris 2): pencarian Edge Add-ons "Keyboard Aksara Jawa" tidak menemukan ekstensi kita (belum dikirim). Masih tertunda.
+- Amazon Appstore (baris 5–15): pencarian "Keyboard Aksara Jawa" di amazon.com, .it, .de, .es, .co.jp, .ca, .com.br, .com.mx, .com.au tidak menemukan aplikasi kita; .co.uk dan .fr memberi halaman galat/kosong. Tetap Pending Review.
+- AMO baris 3 dan 16: tetap LIVE (API publik 200), tidak berubah.
+
+## 17 Des 2026 (Kamis, Hari 6)
+Dibangun: gem Ruby `hanacaraka-latih` (hanacaraka-latih/gem/: pustaka + CLI, perintah baris/arti/kartu/sandhangan/cari/kuis/latih/statistik), paket NuGet `AlihAksaraJawa.Nama` (aksara-jawa-nama/nuget/: pustaka net8.0 + netstandard2.0, CLI, tes), skill ClawHub `hanacaraka-latih` (hanacaraka-latih/clawhub/). Tes: gem 17 tes / 145 assertion lulus, `gem build` + pemasangan lokal OK; NuGet 13 tes xunit lulus, keluaran C# identik dengan crate Rust pada 4.016 nama × 16 kombinasi opsi (termasuk bagian, suku kata, catatan), keluaran CLI C# sama dengan CLI Rust; frontmatter SKILL.md valid (YAML). Sebelum terbit dicek: belum ada gem/paket/skill dengan nama tersebut (tidak ada duplikat).
+
+- RubyGems `hanacaraka-latih` 1.0.0 (baris 37): LIVE https://rubygems.org/gems/hanacaraka-latih (diterbitkan 17 Des 10:53 PKT; satu kali percobaan dengan kode OTP tersimpan GEM_OTP berhasil, MFA aktif). Tautan "Homepage" (label kolom homepage) → /blog/hanacaraka/, rel="nofollow" (Nofollow). Halaman RubyGems saat ini tidak menampilkan README gem, jadi anchor README "urutan Hanacaraka" tidak tampil di RubyGems.
+- NuGet `AlihAksaraJawa.Nama` 1.0.0 (baris 38): LIVE https://www.nuget.org/packages/AlihAksaraJawa.Nama (kunci API diterima). "Project website" rel="nofollow" dan README "https://alihaksarajawa.id/" rel="noopener noreferrer nofollow" → beranda (Nofollow).
+- ClawHub skill `hanacaraka-latih` 1.0.0 (baris 39): LIVE https://clawhub.ai/nbkdevs/skills/hanacaraka-latih (awalnya pending.publication, lalu publik; moderasi CLEAN). README "Aksara Jawa" → beranda, tanpa rel (Dofollow). Homepage frontmatter = beranda (metadata). ClawHub melisensikan ulang skill sebagai MIT-0.
+- RubyDoc.info (baris 40): belum terindeks (404). Pending Review, cek ulang besok.
+- lib.rs (baris 41): LIVE https://lib.rs/crates/aksara-jawa-nama . README "Aksara Jawa nama" rel="noopener ugc nofollow" dan "Home (alihaksarajawa.id)" rel="nofollow ugc" → /aksara-jawa-nama/ (Nofollow).
+
+Cek ulang sisa hari sebelumnya:
+- npmmirror (baris 26): masih 0.0.0-stage (placeholder), tanpa tautan. Tetap Pending Review.
+- Edge Add-ons (baris 2): curl ke partner.microsoft.com/dashboard = 000 karena galat sertifikat TLS di box ("unable to get local issuer certificate"); dengan verifikasi dimatikan server menjawab 301, jadi server terjangkau tetapi rantainya tidak bisa diverifikasi box. Headless Chrome tidak memuat halaman (timeout, DOM kosong). Pencarian Edge Add-ons "Keyboard Aksara Jawa": 5 hasil, tidak ada ekstensi kita. Masih belum dikirim.
+- Amazon Appstore (baris 5–15): pencarian "Keyboard Aksara Jawa" di 11 pasar (curl + render headless Chrome untuk .com, .ca, .com.mx, .com.br, .co.uk, .fr) tidak menemukan aplikasi kita. Tetap Pending Review.
+- Socket.dev (baris 32): masih tantangan Cloudflare (curl 403, headless Chrome "Just a moment..."), rel belum bisa dibaca. Tetap Live, Nofollow sesuai rencana.
+- Tidak ada baris Pending Review lain di sheet.
+- Edge Add-ons (baris 2, sisa Hari 1): DIKIRIM 17 Des 2026 ~11:10 PKT lewat peramban box (Partner Center kini terbuka dan sudah masuk). Status "In review" (Microsoft: hingga 7 hari kerja). Product ID f86913ce-165f-4659-92db-560827a24ea2, Store ID 0RDCKBZ6WVRS, CRX ID gmbepbleocngenbjaahmppinnhlcjana. Kebijakan privasi: https://alihaksarajawa.id/kebijakan-privasi/ (satu-satunya tautan situs publik); situs/dukungan: https://alihaksarajawa.id/blog/keyboard-aksara-jawa/ (tidak publik). Deskripsi bahasa Indonesia tanpa URL; bahasa listing English (United States) karena dasbor tidak mengizinkan menambah bahasa. Sheet baris 2: Item URL "Store ID 0RDCKBZ6WVRS (belum publik)", Status Pending Review.
+
+## 18 Des 2026 (Jumat, Hari 7)
+Dibangun: paket Dart `keyboard_aksara_jawa` (keyboard-aksara-jawa/dart/: tata letak 5 kelompok/98 tombol, utilitas sisip/tekan tombol/mode pasangan/hapus satu titik kode/hapus gugus aksara, pemeriksaan blok U+A980–U+A9DF, alih aksara Latin→Jawa dengan opsi murda dan swara, CLI `tata`/`ketik`/`alih`/`kode`/`hapus`), Space statis konverter iamnazzal/alih-aksara-jawa (alih-aksara-jawa/space/: UI sendiri, pustaka alih.js dari src pustaka JS kita), Cek Font Aksara Jawa (font-aksara-jawa/html/cek-font-aksara-jawa.html, satu berkas, dengan font pembanding buatan sendiri dari tools/buat_font_pembanding.py). Tes: `dart analyze` bersih, `dart test` 22 tes lulus, keluaran `keAksara` Dart identik dengan pustaka JS pada 813 baris × 4 kombinasi opsi, `dart pub publish --dry-run` 0 peringatan; Space dan berkas HTML dibuka di headless Chrome: aksara Jawa tampil (font Noto Sans Javanese termuat), konversi dua arah dan tombol tukar benar; pemeriksa font: Noto Sans Javanese 91/91 didukung (juga saat dibuka dari berkas .ttf), Noto Sans/Arial/sans-serif 0/91. Semua tautan situs dicek terhadap tabel Hari 7.
+
+- pub.dev `keyboard_aksara_jawa` 1.0.0 (baris 42): LIVE https://pub.dev/packages/keyboard_aksara_jawa (diterbitkan 18 Des ~10:54 PKT dari CLI; kredensial pub tersimpan masih berlaku, tanpa login interaktif). README "mengetik Aksara Jawa" dan "Homepage" → /blog/keyboard-aksara-jawa/, semua rel="ugc" (Nofollow).
+- HF Space iamnazzal/alih-aksara-jawa (baris 43): LIVE https://huggingface.co/spaces/iamnazzal/alih-aksara-jawa (publik). 401 pada curl anonim sebelum dibuat = Space belum ada (dengan token: 404 "Repository not found"; tidak muncul di daftar Space iamnazzal). Tautan di aplikasi Space "Aksara Jawa" → beranda, tanpa rel (Dofollow). Catatan: README Space hanya tampil di halaman berkas .../blob/main/README.md dengan rel="nofollow" (sama seperti Space keyboard); yang tampil di halaman Space adalah aplikasi.
+- HTML cek-font-aksara-jawa.html (baris 44): LIVE sebagai aset rilis v1.0.0 https://github.com/nbkdevs/font-aksara-jawa/releases/tag/v1.0.0 (aset diunduh dan identik dengan berkas lokal). Di dalam berkas: "Font Aksara Jawa" → /blog/font-aksara-jawa/, tanpa rel (Dofollow), jadi kolom Link Type diubah ke Dofollow (rencana Nofollow). Halaman rilis GitHub sendiri tidak memuat tautan situs; GitHub menyajikan aset sebagai unduhan (attachment).
+- GitHub nbkdevs/font-aksara-jawa (baris 45): LIVE https://github.com/nbkdevs/font-aksara-jawa (publik, homepage repo = /blog/font-aksara-jawa/). README "Font Aksara Jawa" rel="nofollow" dan homepage repo rel="noopener noreferrer nofollow" → /blog/font-aksara-jawa/ (Nofollow). Perubahan lokal yang belum di-commit pada BRAND.md/README.md (yang menulis homepage = beranda) dibuang; dipakai tabel Hari 7.
+- Ruby Toolbox (baris 46): belum ada (404 di /projects/hanacaraka-latih, pencarian tidak menemukan gem). Pending Review, cek ulang besok.
+
+Cek ulang sisa hari sebelumnya:
+- Edge Add-ons (baris 2): LIVE. URL dengan Store ID (…/addons/detail/0RDCKBZ6WVRS) memberi 404, tetapi listing publik ada di https://microsoftedge.microsoft.com/addons/detail/keyboard-aksara-jawa/gmbepbleocngenbjaahmppinnhlcjana (CRX ID). Tautan "privacy policy" → /kebijakan-privasi/ rel="noopener noreferrer" (Dofollow). Selain itu nama pengembang "NBK Apps" tertaut ke /blog/keyboard-aksara-jawa/ tanpa rel (Dofollow) — tautan situs kedua yang ternyata tampil publik. Sheet: Item URL = URL listing, Status Live.
+- RubyDoc.info (baris 40): sekarang HTTP 202 "Processing hanacaraka-latih-1.0.0" (sebelumnya 404), belum ada halaman/tautan. Tetap Pending Review.
+- npmmirror (baris 26): masih 0.0.0-stage, tanpa tautan. Tetap Pending Review.
+- Amazon Appstore (baris 5–15): pencarian "Keyboard Aksara Jawa" (kategori Appstore) di .com, .de, .it, .es, .co.jp, .ca, .com.br, .com.mx, .com.au tidak menemukan aplikasi kita; .co.uk (202/503) dan .fr (kosong) tidak memberi hasil pencarian. Tetap Pending Review. Perbaikan 1.0.1 (amazon-resubmit/) belum diunggah: konsol pengembang Amazon keluar sesi dan perlu kata sandi Nazzal. Tidak ada pengajuan ulang hari ini.
+- Socket.dev (baris 32): kini terbaca dari box (curl 200). README "Aksara Jawa", "alihaksarajawa.id", "panduan Aksara Jawa" → beranda, rel="nofollow ugc noopener noreferrer" (Nofollow, sesuai sheet).
+
 
 ## 19 Des 2026 (Sabtu, Hari 8)
-- Ruby Toolbox (baris 46): LIVE https://www.ruby-toolbox.com/projects/hanacaraka-latih. Tombol "Homepage" → /blog/hanacaraka/ tanpa rel; README root "Hanacaraka" → /blog/hanacaraka/ rel="nofollow" dan "Alih Aksara Jawa" → beranda rel="nofollow".
-- RubyDoc.info (baris 40): 404 "We haven't generated any docs", tetap Pending Review.
+Hari 8 = baris 47–50. Semua persiapan CLI selesai; keempat item perlu sesi peramban yang sudah masuk (tidak ada token GitLab/Bitbucket/Context7/Peerlist di box). Tidak ada item Hari 9+ yang dikerjakan. Berkas kit: day8/ (mirrors/gitlab/README.md, mirrors/bitbucket/README.md, context7/llms.txt, context7/context7.json, gitlab.md, bitbucket.md, context7.md, peerlist.md, peerlist/*.png).
+
+- GitLab mirror nbkdevs/alih-aksara-jawa (baris 47): BELUM DIBUAT, butuh peramban. API GitLab 404 (belum ada). README khusus mirror disiapkan: satu tautan situs "aksara Jawa online" → https://alihaksarajawa.id/. Pendekatan: impor dari GitHub, lalu ganti README.md hanya di GitLab (seperti bjs-menu 12 Des, commit "Edit README.md"); repo GitHub tidak diubah. Sheet tetap Planned.
+- Bitbucket mirror nbkdevs/keyboard-aksara-jawa (baris 48): BELUM DIBUAT, butuh peramban. API Bitbucket 404 (belum ada). README khusus mirror: satu tautan situs "papan tombol Jawa" → https://alihaksarajawa.id/blog/keyboard-aksara-jawa/. Pendekatan sama (impor, lalu edit README hanya di Bitbucket; bjs/orefinder: "README.md edited online with Bitbucket"). Sheet tetap Planned.
+- Context7 llms.txt repo font-aksara-jawa (baris 49): llms.txt (bahasa Indonesia, "Font Aksara Jawa" → /blog/font-aksara-jawa/) dan context7.json di-commit ke GitHub nbkdevs/font-aksara-jawa (942d41a); https://raw.githubusercontent.com/nbkdevs/font-aksara-jawa/master/llms.txt = 200. Pengiriman di context7.com/add-library butuh peramban. Halaman library belum ada (404). Catatan: dokumentasi Context7 menyebut dokumentasi yang sebagian besar bukan bahasa Inggris dilewati, jadi penguraian bisa gagal. Situs ternyata punya https://alihaksarajawa.id/llms.txt (belum terdaftar di Context7), tetapi baris ini meminta repo. Sheet tetap Planned.
+- Peerlist proyek 'Keyboard Aksara Jawa' (baris 50): BELUM DIBUAT, butuh peramban. Profil https://peerlist.io/nbkdevs ada (5 proyek lama, belum ada Keyboard Aksara Jawa). Teks listing bahasa Indonesia + grafis (cover 1200x630, galeri 1270x760 ×3, logo) di day8/. Website = https://alihaksarajawa.id/ (URL polos). Sheet tetap Planned.
+
+Cek ulang sisa hari sebelumnya:
+- Ruby Toolbox (baris 46): LIVE https://www.ruby-toolbox.com/projects/hanacaraka-latih (sebelumnya 404). Tombol "Homepage" → /blog/hanacaraka/ tanpa rel (Dofollow). README yang ditampilkan adalah README root repo GitHub (bukan gem/README.md): "Hanacaraka" → /blog/hanacaraka/ rel="nofollow", dan "Alih Aksara Jawa" → beranda rel="nofollow" (tautan ke halaman lain, berasal dari README root). Kolom Link Type diubah Dofollow → Nofollow (anchor rencana "Hanacaraka" nofollow); Status Live.
+- RubyDoc.info (baris 40): kembali HTTP 404 "We haven't generated any docs for hanacaraka-latih" (kemarin 202 Processing). Tetap Pending Review.
+- npmmirror (baris 26): masih 0.0.0-stage. Sinkronisasi diminta lagi (PUT syncs → 201, state processing), tetap 0.0.0-stage setelah menunggu. Tetap Pending Review.
+- Amazon Appstore (baris 5–15): pencarian "Keyboard Aksara Jawa" (kategori aplikasi) tidak menemukan aplikasi kita di .com, .de, .ca ("No results … in Apps & Games"), .it, .es, .co.jp, .com.mx, .com.br, .com.au; .co.uk lewat headless Chrome juga "No results"; .fr memberi halaman tantangan AWS WAF (202), tidak bisa dicek. Tetap Pending Review. Perbaikan 1.0.1 masih belum diunggah (konsol Amazon perlu kata sandi Nazzal); tidak dicoba.
+
+### 19 Des 2026, siang: hasil peramban Hari 8
+- GitLab mirror nbkdevs/alih-aksara-jawa (baris 47): LIVE https://gitlab.com/nbkdevs/alih-aksara-jawa (publik, impor dari GitHub; README khusus mirror di-commit hanya di GitLab, commit e8a1e6c4; repo GitHub tidak diubah). README "aksara Jawa online" → https://alihaksarajawa.id/, rel="nofollow noreferrer noopener" (Nofollow). Sheet: Live.
+- Bitbucket mirror nbkdevs/keyboard-aksara-jawa (baris 48): LIVE https://bitbucket.org/nbkdevs/keyboard-aksara-jawa (publik, is_private false; proyek "Softrank"; README khusus mirror, commit 5078eda). README "papan tombol Jawa" → /blog/keyboard-aksara-jawa/, rel="nofollow" (Nofollow). Website repo = /blog/keyboard-aksara-jawa/. Sheet: Live.
+- Context7 repo font-aksara-jawa (baris 49): halaman library LIVE https://context7.com/nbkdevs/font-aksara-jawa (dikirim lewat masuk GitHub nbkdevs; terindeks, 21 cuplikan). Halaman hanya menautkan ke GitHub (rel="noopener noreferrer"); tidak ada tautan ke alihaksarajawa.id di halaman library. Sheet: Item URL diisi, Link Type "No site link", Status Live.
+- Peerlist proyek 'Keyboard Aksara Jawa' (baris 50): LIVE https://peerlist.io/nbkdevs/project/keyboard-aksara-jawa (publik, tanpa review/bayar). Tombol "Visit" → https://alihaksarajawa.id/?ref=peerlist&utm_source=peerlist, rel="noopener noreferrer nofollow ugc" (Nofollow). Sheet: Live.
+
+Cek ulang (siang):
+- npmmirror (baris 26): kini tersinkron ke 1.0.0 (sebelumnya 0.0.0-stage). Halaman (dirender) menampilkan README "Aksara Jawa", "alihaksarajawa.id", "panduan Aksara Jawa" dan tautan homepage → beranda, tanpa rel (Dofollow). Sheet: Status Live.
+- RubyDoc.info (baris 40): masih 404. Tetap Pending Review.
+- Ruby Toolbox (baris 46): tetap LIVE.
+- Amazon Appstore (baris 5–15): "No results … in Apps & Games" untuk "Keyboard Aksara Jawa" di .com, .de, .co.jp, .es, .it, .com.mx; .com.br dan .ca tidak memberi hasil yang bisa dibaca. Tetap Pending Review; perbaikan 1.0.1 masih menunggu kata sandi konsol Amazon dari Nazzal.
