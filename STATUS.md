@@ -11,3 +11,7 @@ Tracker: https://docs.google.com/spreadsheets/d/1FmeV4d5lJ4V8EcWGSosv0CQSXUEt5xA
 | RubyDoc.info | https://www.rubydoc.info/gems/hanacaraka-latih | otomatis dari README gem | Pending Review (belum terindeks, 17 Des 2026) |
 
 Sumber: `gem/` (gem Ruby hanacaraka-latih 1.0.0), `clawhub/` (skill ClawHub hanacaraka-latih 1.0.0).
+
+## 19 Des 2026 (Sabtu, Hari 8)
+- Ruby Toolbox (baris 46): LIVE https://www.ruby-toolbox.com/projects/hanacaraka-latih. Tombol "Homepage" → /blog/hanacaraka/ tanpa rel; README root "Hanacaraka" → /blog/hanacaraka/ rel="nofollow" dan "Alih Aksara Jawa" → beranda rel="nofollow".
+- RubyDoc.info (baris 40): 404 "We haven't generated any docs", tetap Pending Review.
