@@ -118,3 +118,22 @@ Cek ulang (siang):
 - RubyDoc.info (baris 40): masih 404. Tetap Pending Review.
 - Ruby Toolbox (baris 46): tetap LIVE.
 - Amazon Appstore (baris 5–15): "No results … in Apps & Games" untuk "Keyboard Aksara Jawa" di .com, .de, .co.jp, .es, .it, .com.mx; .com.br dan .ca tidak memberi hasil yang bisa dibaca. Tetap Pending Review; perbaikan 1.0.1 masih menunggu kata sandi konsol Amazon dari Nazzal.
+
+## 20 Des 2026 (Minggu, Hari 9) — dicatat 21 Des
+Bagian build/CLI selesai 20 Des (lihat day9/notes.md); bagian peramban juga selesai 20 Des, tetapi belum dicatat di sini atau di sheet sampai 21 Des.
+- ClawHub skill alih-aksara-jawa 1.0.0 (baris 51): LIVE https://clawhub.ai/nbkdevs/skills/alih-aksara-jawa . SKILL.md "Aksara Jawa" → https://alihaksarajawa.id/, tanpa rel (Dofollow). Sheet: Live.
+- Context7 repo keyboard-aksara-jawa (baris 52): halaman library LIVE https://context7.com/nbkdevs/keyboard-aksara-jawa (terindeks). Halaman hanya menautkan ke GitHub; llms.txt yang dihasilkan Context7 tidak memuat tautan situs (llms.txt repo punya "Keyboard Aksara Jawa" → /blog/keyboard-aksara-jawa/). Sheet: Link Type "No site link", Status Live (sama seperti baris 49).
+- VS Code Marketplace nbkdevs.aksara-jawa 1.0.0 (baris 53): LIVE https://marketplace.visualstudio.com/items?itemName=nbkdevs.aksara-jawa (rilis 20 Des 2026 11:31 PKT). README "font Jawa Unicode" → /blog/font-aksara-jawa/, rel="noreferrer noopener nofollow" (Nofollow). Sheet: Live.
+- Indie Hackers (baris 54): belum ada hasil tercatat pada 20 Des.
+
+## 21 Des 2026 (Senin, Hari 10)
+Hari 10 = baris 55–57, ditambah sisa Hari 9 (baris 54).
+- Indie Hackers produk 'Alih Aksara Jawa' (baris 54, sisa Hari 9): DILEWATI. Peramban sudah masuk sebagai nbkshing, tetapi https://www.indiehackers.com/products/new memberi 404; tombol "Add product" juga mengarah ke sana. Tidak ada halaman produk "Alih Aksara Jawa". Formulir produk di halaman edit profil hanya menambah entri profil, bukan halaman produk publik, jadi tidak dipakai. Sheet: Skipped.
+- Launching Next (baris 55): DILEWATI sesuai aturan Nazzal 12 Des (jangan kirim ke situs antrean panjang; antrean gratis Launching Next ~4 bulan). Sheet: Skipped.
+- PitchWall (baris 56): DILEWATI sesuai aturan yang sama (antrean review minimal 30 hari, dicatat di proyek bjs-menu). Sheet: Skipped.
+- UI Comet (baris 57): DILEWATI. https://launches.uicomet.com/submit = 404; tidak ada halaman submit gratis, hanya penempatan sponsor berbayar (mulai $100). Tidak dibayar. Sheet: Skipped.
+- Tidak ada item Hari 11+ yang dikerjakan.
+
+Cek ulang:
+- RubyDoc.info (baris 40): masih HTTP 202 (sedang diproses). Tetap Pending Review.
+- Amazon Appstore (baris 5–15): .de, .it, .es, .com.au menampilkan "No results" untuk "Keyboard Aksara Jawa"; .co.jp tanpa hasil produk; .com, .ca, .com.br, .com.mx (503) dan .co.uk, .fr (202 kosong) tidak bisa dibaca. Aplikasi kita tidak ditemukan. Tetap Pending Review; unggahan 1.0.1 masih menunggu kata sandi konsol Amazon dari Nazzal.
