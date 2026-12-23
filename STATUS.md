@@ -137,3 +137,28 @@ Hari 10 = baris 55–57, ditambah sisa Hari 9 (baris 54).
 Cek ulang:
 - RubyDoc.info (baris 40): masih HTTP 202 (sedang diproses). Tetap Pending Review.
 - Amazon Appstore (baris 5–15): .de, .it, .es, .com.au menampilkan "No results" untuk "Keyboard Aksara Jawa"; .co.jp tanpa hasil produk; .com, .ca, .com.br, .com.mx (503) dan .co.uk, .fr (202 kosong) tidak bisa dibaca. Aplikasi kita tidak ditemukan. Tetap Pending Review; unggahan 1.0.1 masih menunggu kata sandi konsol Amazon dari Nazzal.
+
+
+## 22 Des 2026 (Selasa, Hari 11)
+Hari 11 = baris 58–60. Tidak ada sisa hari sebelumnya yang bisa dikerjakan ulang (Indie Hackers, Launching Next, PitchWall, UI Comet sudah Skipped). Tidak ada item Hari 12+ yang dikerjakan.
+
+- Product Hunt 'Alih Aksara Jawa' (baris 58): DIKIRIM lewat peramban box (akun NBK Devs @nbk_devs, sudah masuk). Dijadwalkan launch 22 Des 2026 12:01 AM PST (= 1:01 PM PKT hari ini). URL produk https://www.producthunt.com/products/alih-aksara-jawa (tanpa query). Tombol "Visit website" → https://alihaksarajawa.id/?ref=producthunt&utm_source=producthunt, rel="noreferrer noopener ugc" (Nofollow, sesuai rencana). Halaman publik belum bisa dicek dari luar saat terjadwal (curl 403 Cloudflare; dilihat dari akun pembuat). Teks bahasa Indonesia; deskripsi dipendekkan sedikit karena batas 260 karakter PH. Kit: day11/producthunt.md, grafis day11/producthunt/. Sheet: Item URL diisi, Link Type Nofollow, Status Pending Review (ubah ke Live setelah launch dan halaman publik terverifikasi).
+- TinyLaunch (baris 59): DILEWATI sesuai aturan Nazzal 12 Des (jangan kirim ke situs dengan antrean/jadwal launch panjang; playbook menyebut TinyLaunch scheduled launches; proyek bjs-menu mencatat TinyLaunch Skipped dengan aturan yang sama; Massar dijadwalkan launch 11 Jan 2027). Sheet: Skipped.
+- Snap Updates (baris 60): DILEWATI. snapupdates.com dan www.snapupdates.com dialihkan ke halaman HugeDomains "domain for sale" (domain parkir/dijual), sama seperti catatan proyek Massar. Sheet: Skipped.
+
+Cek ulang:
+- RubyDoc.info (baris 40): masih HTTP 404. Tetap Pending Review.
+- Amazon Appstore (baris 5–15): .de, .it, .es, .co.jp, .com.au menampilkan "No results … in Apps & Games" untuk "Keyboard Aksara Jawa"; .com, .ca, .com.mx (503), .co.uk, .fr (202 kosong) dan .com.br (halaman kecil tanpa hasil) tidak bisa dibaca. Aplikasi kita tidak ditemukan. Tetap Pending Review; unggahan 1.0.1 masih menunggu kata sandi konsol Amazon dari Nazzal.
+
+
+## 23 Des 2026 (Rabu, Hari 12)
+Hari 12 = baris 61–63. Tidak ada sisa hari sebelumnya yang bisa dikerjakan ulang (Indie Hackers, Launching Next, PitchWall, UI Comet, TinyLaunch, Snap Updates sudah Skipped). Tidak ada item Hari 13 yang dikerjakan.
+
+- Open VSX nbkdevs.aksara-jawa 1.0.0 (baris 61): DIUNGGAH. Masuk ke open-vsx.org lewat GitHub (nbkdevs), token akses baru dibuat di pengaturan (disimpan hanya di berkas lokal day12/.ovsx_pat, tidak dicetak), lalu `ovsx publish` .vsix yang sama dengan VS Code Marketplace (font-aksara-jawa/vscode/release/aksara-jawa-1.0.0-openvsx.vsix; 13 tes lulus) → "Published nbkdevs.aksara-jawa v1.0.0". Namespace nbkdevs sudah ada. Namun halaman publik https://open-vsx.org/extension/nbkdevs/aksara-jawa masih "Extension Not Found" (API 404). Di Settings → Extensions milik nbkdevs ekstensi terdaftar v1.0.0 dengan tanda "Namespace not verified", sama seperti BJ's Meal Totaler dan Ore Y-Level. Jadi belum publik sampai namespace nbkdevs diverifikasi oleh Open VSX/Eclipse. README berisi "font Jawa Unicode" → /blog/font-aksara-jawa/ (rel belum bisa dicek). Sheet: Item URL diisi, Status Pending Review.
+- Codeberg mirror hanacaraka-latih (baris 62): TERTUNDA. Codeberg memblokir IP box: HTTP 429 "Your IP address has been blocked by Codeberg" untuk halaman web dan API (IPv4 dan IPv6), dari peramban maupun curl. Tidak ada yang dibuat. README khusus Codeberg sudah disiapkan: day12/codeberg/README.md (satu tautan situs: "urutan Hanacaraka" → /blog/hanacaraka/; tautan merek ke beranda dilepas agar hanya halaman Hanacaraka yang ditautkan). Website repo: https://alihaksarajawa.id/blog/hanacaraka/. Sheet: tetap Planned; coba lagi besok.
+- SourceForge proyek aksara-jawa-nama (baris 63): TERTUNDA. Peramban box tidak masuk ke SourceForge, dan pengelola kata sandi tidak menawarkan login tersimpan untuk iamnazzal; tidak ada login SourceForge yang bisa dipakai di sini. Tidak membuat akun baru. Proyek belum ada (404). Kit siap: day12/sourceforge/PROJECT.md (deskripsi Indonesia, tautan "nama dalam Aksara Jawa" → /aksara-jawa-nama/, website /aksara-jawa-nama/, MIT) dan day12/sourceforge/aksara-jawa-nama-1.0.0.zip (sumber Rust+PHP, tes Rust lulus). Perlu Nazzal masuk ke SourceForge sebagai iamnazzal di peramban box. Sheet: tetap Planned.
+
+Cek ulang:
+- Product Hunt (baris 58): LIVE. Halaman produk https://www.producthunt.com/products/alih-aksara-jawa terbuka (launchState "live", diluncurkan 22 Des). Tombol "Visit website" dan tautan Company Info → https://alihaksarajawa.id/?ref=producthunt&utm_source=producthunt, rel="noreferrer noopener ugc" (Nofollow). Sheet: Status Live.
+- RubyDoc.info (baris 40): masih HTTP 404. Tetap Pending Review.
+- Amazon Appstore (baris 5–15): .com.au "No results … in Apps & Games"; .com menampilkan hasil keyboard lain tanpa "Keyboard Aksara Jawa"; .ca, .com.br, .com.mx, .de, .es, .it halaman galat; .co.uk, .fr kosong; .co.jp tidak terbaca. Aplikasi kita tidak ditemukan. Tetap Pending Review; unggahan 1.0.1 masih menunggu kata sandi konsol Amazon dari Nazzal.
