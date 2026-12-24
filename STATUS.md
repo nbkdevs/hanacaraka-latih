@@ -162,3 +162,31 @@ Cek ulang:
 - Product Hunt (baris 58): LIVE. Halaman produk https://www.producthunt.com/products/alih-aksara-jawa terbuka (launchState "live", diluncurkan 22 Des). Tombol "Visit website" dan tautan Company Info → https://alihaksarajawa.id/?ref=producthunt&utm_source=producthunt, rel="noreferrer noopener ugc" (Nofollow). Sheet: Status Live.
 - RubyDoc.info (baris 40): masih HTTP 404. Tetap Pending Review.
 - Amazon Appstore (baris 5–15): .com.au "No results … in Apps & Games"; .com menampilkan hasil keyboard lain tanpa "Keyboard Aksara Jawa"; .ca, .com.br, .com.mx, .de, .es, .it halaman galat; .co.uk, .fr kosong; .co.jp tidak terbaca. Aplikasi kita tidak ditemukan. Tetap Pending Review; unggahan 1.0.1 masih menunggu kata sandi konsol Amazon dari Nazzal.
+
+## 24 Des 2026 (Kamis, Hari 13): sapuan akhir
+Hari 13 = cek ulang semua baris, perbarui tautan "lainnya" di README GitHub, perbarui STATUS.md, laporan akhir. Tidak ada batch baru hari ini. Sisa Hari 12: Codeberg (baris 62) dan SourceForge (baris 63).
+
+Sisa Hari 12:
+- Codeberg mirror hanacaraka-latih (baris 62): TERTUNDA. Blokir IP Codeberg sudah hilang (profil nbkdevs 200; API repo 404 = repo belum ada). Tetapi peramban box tidak masuk ke Codeberg, dan "Sign in with GitHub" (GitHub nbkdevs) mengarah ke https://codeberg.org/user/link_account yang meminta kata sandi Codeberg nbkdevs + captcha. Tidak ada token Codeberg di box. Mirror lokal siap: day13/codeberg-mirror/ (README khusus Codeberg, satu tautan "urutan Hanacaraka" → /blog/hanacaraka/). Perlu Nazzal menautkan/masuk ke Codeberg sebagai nbkdevs di peramban box. Sheet: tetap Planned.
+- SourceForge proyek aksara-jawa-nama (baris 63): TERTUNDA. Peramban box tidak masuk (hanya formulir nama pengguna + kata sandi, tanpa login Google/GitHub), tidak ada login tersimpan. Proyek belum ada (404). Kit siap di day12/sourceforge/. Perlu Nazzal masuk ke SourceForge sebagai iamnazzal di peramban box. Sheet: tetap Planned.
+
+Cek ulang semua baris (HTML disimpan di _cek24/):
+- Baris Live yang rel dan targetnya sama dengan sheet: 2 Edge (privacy policy → /kebijakan-privasi/ rel noopener noreferrer = Dofollow; nama pengembang "NBK Apps" → /blog/keyboard-aksara-jawa/ tanpa rel), 3 dan 16 AMO (tautan lewat pengalih keluar Mozilla, rel nofollow → beranda), 17, 20, 23, 31, 45 GitHub (nofollow), 19 PyPI (nofollow; meta googlebot noindex), 24 jsDelivr (nofollow), 25 UNPKG (tanpa rel, Dofollow), 26 npmmirror (tanpa rel, Dofollow), 27 Yarn (noopener noreferrer, Dofollow), 28 PyPI Stats (tanpa rel, Dofollow), 29 crates.io (kolom homepage tanpa rel = Dofollow; README nofollow), 30 Packagist (nofollow; halaman meta noindex, nofollow), 32 Socket (nofollow ugc), 33 deps.dev (nofollow), 35 Safety DB (noopener noreferrer, Dofollow), 36 docs.rs (tanpa rel, Dofollow), 37 RubyGems (nofollow), 38 NuGet (nofollow; halaman masih meta noindex), 39 dan 51 ClawHub (tanpa rel, Dofollow), 41 lib.rs (nofollow ugc), 42 pub.dev (ugc), 43 HF Space alih-aksara-jawa (tautan di aplikasi "Aksara Jawa" tanpa rel, Dofollow), 44 berkas HTML (tanpa rel, Dofollow), 47 GitLab (nofollow), 48 Bitbucket (nofollow), 49 dan 52 Context7 (hanya tautan ke GitHub, tanpa tautan situs; kini halaman Context7 font menampilkan teks llms.txt berisi "[Font Aksara Jawa](...)" tetapi sebagai teks, bukan tautan), 53 VS Code Marketplace (nofollow), 50 Peerlist (nofollow ugc; halaman meta noindex nofollow ugc).
+- Baris 4 Chrome Web Store tema Batik: halaman publik terbuka, URL beranda ada di data halaman tetapi tidak ada tautan yang bisa diklik yang terlihat. Tetap Live.
+- Baris 21 Docker Hub: README "papan tombol Jawa" → /blog/keyboard-aksara-jawa/, rel="noopener noreferrer" (Dofollow). Sheet masih Nofollow.
+- Baris 22 HF Space keyboard: tautan di aplikasi Space "Keyboard Aksara Jawa" → /blog/keyboard-aksara-jawa/ tanpa rel (Dofollow); tampilan berkas README nofollow. Sheet Nofollow (berdasarkan README).
+- Baris 46 Ruby Toolbox: tombol "Homepage" → /blog/hanacaraka/ tanpa rel (Dofollow); README "Hanacaraka" dan "Alih Aksara Jawa" nofollow. Sheet Nofollow (diubah 19 Des karena anchor rencana).
+- Baris 18 npm, 34 Ecosyste.ms, 58 Product Hunt: halaman tantangan bot hari ini, rel tidak bisa dibaca ulang; tidak berubah dari verifikasi sebelumnya.
+- Baris 40 RubyDoc.info: masih belum ada (404 / 521). Tetap Pending Review.
+- Baris 61 Open VSX: masih "Extension Not Found" (API 404), namespace nbkdevs belum diverifikasi. Tetap Pending Review.
+- Baris 5–15 Amazon: .com, .ca, .co.jp, .com.au "No results"; .com.br dan .com.mx hasil umum tanpa aplikasi kita; .co.uk, .de, .es, .fr, .it halaman galat. Aplikasi tidak ditemukan. Tetap Pending Review; unggahan 1.0.1 masih menunggu kata sandi konsol Amazon dari Nazzal.
+- Baris 54–57, 59, 60: tetap Skipped.
+- Indexabilitas: noindex ditemukan di NuGet (38), Packagist (30), Peerlist (50), PyPI (19, googlebot noindex), UNPKG (25, header). Catatan Nazzal 23 Des: kecualikan baris NuGet dari sheet pelacak sampai NuGet menghapus noindex; belum dihapus, menunggu keputusan Nazzal.
+
+README GitHub (tautan ringan, sesuai arahan Nazzal 23 Des: jangan saling menautkan semua aset):
+- alih-aksara-jawa: bagian "Coba tanpa memasang" → HF Space iamnazzal/alih-aksara-jawa dan npm.
+- keyboard-aksara-jawa: baris Image Docker di tabel → tautan Docker Hub.
+- aksara-jawa-nama: nama paket di tabel "Isi repositori" → crates.io dan Packagist.
+- hanacaraka-latih: di "Pasang" → PyPI dan RubyGems.
+- font-aksara-jawa: bagian "Ekstensi VS Code" → VS Code Marketplace.
+- Tautan situs di README tidak diubah. Usulan: day13/readme-proposals.md.

@@ -19,6 +19,8 @@ pip install hanacaraka-latih
 
 Butuh Python 3.8 atau lebih baru. Agar aksara tampil benar di terminal, pakai font yang mendukung Aksara Jawa (misalnya Noto Sans Javanese).
 
+Halaman paket: [hanacaraka-latih di PyPI](https://pypi.org/project/hanacaraka-latih/). Versi Ruby (gem) tersedia di [RubyGems](https://rubygems.org/gems/hanacaraka-latih).
+
 ## Baris perintah
 
 ```bash
